@@ -1,0 +1,7 @@
+# 1. Ask the user for the bill amount.
+# 2. Ask the user for the tip percentage.
+# 3. Ask the user for how many people are splitting the bill.
+# 4.Calculate the tip using tip = bill x percentage / 100
+# 5. Show the tip, the total and what each person pays
+#6. Use if and elif logic to check whether the tip is small, moderate, generous
+#7. Test if the code works using certain conditions to test it.
